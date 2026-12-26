@@ -2668,9 +2668,17 @@
       "generated_articles": 0,
       "published_articles": 0,
       "errors": []
+    },
+    {
+      "timestamp": "2026-12-26T09:39:40.002370Z",
+      "status": "success",
+      "generated_topics": 0,
+      "generated_articles": 0,
+      "published_articles": 0,
+      "errors": []
     }
   ],
   "articles_published": 816,
-  "last_run": "2026-12-25T10:07:38.850195Z",
+  "last_run": "2026-12-26T09:39:40.002370Z",
   "errors": []
 }
